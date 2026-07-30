@@ -6,6 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Model X | Tesla</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/responsive.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         * {
@@ -20,86 +23,7 @@
             width: 100%;
             background-color: #fff;
         }
-
-        .navbar {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            z-index: 999;
-            background: transparent;
-            padding: 15px 40px;
-            transition: 0.3s;
-        }
-
-        .navbar-nav .nav-link {
-            color: #fff;
-            font-size: 15px;
-            font-weight: 600;
-            margin: 0 16px;
-        }
-
-        .logo {
-            color: #fff;
-            text-decoration: none;
-        }
-
-        .logo svg {
-            height: 24px;
-            width: auto;
-            color: #fff;
-        }
-
-        .nav-icons {
-            display: flex;
-            gap: 20px;
-            align-items: center;
-            color: #fff;
-        }
-
-        .nav-icons svg {
-            width: 24px;
-            height: 24px;
-            cursor: pointer;
-        }
-
-        .mega-menu {
-            position: absolute;
-            top: 100%;
-            left: 0;
-            width: 100%;
-            background-color: #fff;
-            z-index: 1000;
-            display: none;
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
-            border-top: 1px solid #f4f4f4;
-        }
-
-        .mega-menu a:hover {
-            opacity: 0.7;
-        }
-
-        .navbar.menu-open {
-            background-color: #fff !important;
-            backdrop-filter: none !important;
-        }
-
-        .navbar.menu-open .nav-link {
-            color: #171a20 !important;
-        }
-
-        .navbar.menu-open .logo {
-            color: #171a20 !important;
-        }
-
-        .navbar.menu-open .logo svg {
-            color: #171a20 !important;
-        }
-
-        .navbar.menu-open .nav-icons {
-            color: #171a20 !important;
-        }
-
-        /* Sub Navbar (Sticky) */
+/* Sub Navbar (Sticky) */
         .sub-navbar {
             position: fixed;
             top: -70px;
@@ -1471,49 +1395,7 @@
             .estimate-inputs { grid-template-columns: 1fr; }
             .estimate-result .est-monthly { font-size: 36px; }
         }
-    
-    /* --- Mobile Responsive Updates --- */
-    @media (max-width: 991px) {
-        /* Navbar & Mega Menu Fixes */
-        .mega-menu { display: none !important; } /* Disable hover menus on tablet/mobile */
-        .navbar-collapse { background: #fff; padding: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
-        .navbar-nav .nav-link { color: #171a20 !important; border-bottom: 1px solid #f4f4f4; padding: 12px 0; margin: 0; }
-        .nav-icons { color: #171a20 !important; margin-top: 20px; justify-content: flex-start; }
-        .logo svg { color: #171a20 !important; }
-        
-        /* Grid & Flex Layouts */
-        .row { flex-direction: column; }
-        .col-md-3, .col-md-4, .col-md-6, .col-md-8, .col-auto { width: 100% !important; margin-bottom: 20px; }
-        .d-flex { flex-wrap: wrap; }
-        
-        /* Configurator Split Layout (order_model_y.html) */
-        .configurator-container { flex-direction: column !important; }
-        .left-col { width: 100% !important; height: auto !important; position: relative !important; top: 0 !important; padding: 20px !important; }
-        .right-col { width: 100% !important; padding: 20px 20px 150px 20px !important; }
-        .sticky-footer { width: 100% !important; padding: 15px !important; }
-        
-        /* Hero Text & Modals */
-        h1 { font-size: 32px !important; }
-        h2 { font-size: 28px !important; }
-        .tesla-modal { padding: 20px !important; max-height: 90vh !important; }
-        .compare-table-wrapper { overflow-x: auto; width: 100%; }
-        .compare-table { min-width: 500px; }
-        
-        /* Account Dashboard */
-        .dash-header { display: flex; flex-direction: column; gap: 15px; }
-        .product-grid { grid-template-columns: 1fr !important; }
-    }
-    @media (max-width: 576px) {
-        /* Smaller Phones */
-        .hero-section h1 { font-size: 28px !important; }
-        .btn, .btn-primary, .btn-light { width: 100% !important; margin-bottom: 10px; }
-        .d-flex.gap-4 { gap: 10px !important; flex-direction: column; }
-    }
-    /* Form Error Styles */
-    .form-input.error, .form-control-custom.error { border-color: #e31937 !important; background-color: #fff8f8 !important; }
-    .error-msg { color: #e31937; font-size: 12px; margin-top: 4px; display: none; text-align: left; }
-
-    </style>
+</style>
 </head>
 
 <body>
@@ -2448,8 +2330,8 @@
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <script src="js/navbar.js"></script>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     
     <script>
         // ===== MODAL OPEN / CLOSE =====
@@ -2554,21 +2436,8 @@
 
         // ===== EXISTING JQUERY LOGIC =====
         $(document).ready(function () {
-            // Navbar color change on scroll
+            // Show/hide sub-navbar on scroll
             $(window).scroll(function () {
-                if ($(this).scrollTop() > 50) {
-                    $('.navbar').css('background-color', '#fff');
-                    $('.nav-link, .logo, .nav-icons').css('color', '#171a20');
-                    $('.logo svg').css('color', '#171a20');
-                } else {
-                    if (!$('.navbar').hasClass('menu-open')) {
-                        $('.navbar').css('background-color', 'transparent');
-                        $('.nav-link, .logo, .nav-icons').css('color', '#fff');
-                        $('.logo svg').css('color', '#fff');
-                    }
-                }
-
-                // Show/hide sub-navbar
                 if ($(this).scrollTop() > $(window).height() - 100) {
                     $('#subNavbar').addClass('visible');
                 } else {
